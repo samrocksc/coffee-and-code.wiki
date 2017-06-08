@@ -1,4 +1,4 @@
-# Guides for Submission
+# Basics
 
 This isn't a very advanced project.  We're here to teach basic page manipulation, and the ins an outs of web development.  We want to stay away from any server-side rendered languages, as they are not as transparent, and also we would like to keep the site as static as possible.
 
